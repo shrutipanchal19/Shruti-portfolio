@@ -1,0 +1,123 @@
+.skills-section {
+  text-align: center;
+}
+
+.skills-header-wrapper {
+  margin-bottom: 48px;
+}
+
+.skills-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.2rem, 5vw, 3.2rem);
+  font-weight: 800;
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  letter-spacing: -0.02em;
+}
+
+.title-accent-badge {
+  display: inline-block;
+  background: linear-gradient(135deg, #e056fd, #8b5cf6);
+  color: #ffffff;
+  padding: 2px 20px;
+  border-radius: 50px;
+  box-shadow: 0 4px 20px rgba(224, 86, 253, 0.4);
+}
+
+/* Skills Icon Grid - Matching reference image layout */
+.skills-icon-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 36px 40px;
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 10px;
+}
+
+.skill-grid-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 110px;
+  text-align: center;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  cursor: pointer;
+}
+
+.skill-icon-box {
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.skill-big-icon {
+  font-size: 2.6rem;
+  flex-shrink: 0;
+  transition: transform 0.3s ease;
+}
+
+.skill-grid-name {
+  font-family: var(--font-display);
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  transition: color 0.25s ease;
+}
+
+/* Hover Glow & Animation */
+.skill-grid-item:hover {
+  transform: translateY(-8px);
+}
+
+.skill-grid-item:hover .skill-icon-box {
+  border-color: var(--accent-pink);
+  background: rgba(224, 86, 253, 0.15);
+  box-shadow: 0 12px 30px rgba(224, 86, 253, 0.4);
+}
+
+.skill-grid-item:hover .skill-big-icon {
+  transform: scale(1.18);
+}
+
+.skill-grid-item:hover .skill-grid-name {
+  color: #ffffff;
+  text-shadow: 0 0 10px rgba(224, 86, 253, 0.5);
+}
+
+@media (max-width: 640px) {
+  .skills-icon-grid {
+    gap: 24px 20px;
+  }
+  
+  .skill-grid-item {
+    width: 90px;
+  }
+  
+  .skill-icon-box {
+    width: 64px;
+    height: 64px;
+  }
+  
+  .skill-big-icon {
+    font-size: 2.1rem;
+  }
+  
+  .skill-grid-name {
+    font-size: 0.82rem;
+  }
+}
+
+
