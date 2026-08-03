@@ -6,8 +6,7 @@ import Projects from "./components/Projects";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 
-// App is the top-level component. It doesn't render much
-// itself — it just puts every section in the right order.
+
 function App() {
   return (
     <>

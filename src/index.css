@@ -1,15 +1,10 @@
-/* ============================================
-   DESIGN TOKENS - DARK BLUE & PURPLE / MAGENTA
-   Matching the reference UI screenshot & MERN portfolio
-   ============================================ */
 :root {
-  /* backgrounds — pitch dark blue / deep navy */
+  
   --bg-deep: #080914;
   --bg-surface: #101227;
   --bg-surface-2: #181b3a;
   --bg-surface-hover: #1e2246;
 
-  /* vibrant pink, purple & blue accents */
   --accent-pink: #e056fd;
   --accent-magenta: #d946ef;
   --accent-purple: #a855f7;
@@ -17,12 +12,10 @@
   --accent-blue: #3b82f6;
   --accent-cyan: #06b6d4;
 
-  /* text colors */
   --text-primary: #ffffff;
   --text-secondary: #e2e8f0;
   --text-muted: #94a3b8;
 
-  /* borders & glows */
   --border-color: rgba(168, 85, 247, 0.2);
   --border-glow: rgba(224, 86, 253, 0.4);
   --glow-purple: 0 0 30px rgba(168, 85, 247, 0.35);
@@ -31,7 +24,7 @@
   --radius: 16px;
   --max-width: 1140px;
 
-  /* fonts */
+  
   --font-display: 'Poppins', 'Space Grotesk', sans-serif;
   --font-body: 'Inter', sans-serif;
   --font-mono: 'JetBrains Mono', monospace;
@@ -80,14 +73,14 @@ button {
   cursor: pointer;
 }
 
-/* Visible focus outline */
+
 a:focus-visible,
 button:focus-visible {
   outline: 2px solid var(--accent-pink);
   outline-offset: 3px;
 }
 
-/* Shared section helpers */
+
 .section {
   padding: 90px 24px;
   position: relative;
@@ -134,7 +127,7 @@ button:focus-visible {
   color: var(--accent-purple);
 }
 
-/* Custom Buttons */
+
 .btn {
   display: inline-flex;
   align-items: center;
