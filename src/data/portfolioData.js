@@ -97,6 +97,21 @@ export const projects = [
     demoUrl: "https://text-to-voice-converter-beta.vercel.app",
     githubUrl: "https://github.com/shrutipanchal19",
   },
+  {
+    title: "Grocery E-Commerce Website",
+    description:
+      "A responsive e-commerce web application designed for browsing and purchasing groceries and vegetables.",
+    highlights: [
+      "Built responsive UI for online grocery shopping",
+      "Implemented product showcase and shopping cart",
+      "Optimized for fast loading and smooth navigation"
+    ],
+    tech: ["React.js", "JavaScript", "HTML", "CSS"],
+    hashtags: ["#react", "#ecommerce", "#javascript", "#frontend"],
+    image: "/ecom-website.png",
+    demoUrl: "https://e-com-website-lac.vercel.app",
+    githubUrl: "https://github.com/shrutipanchal19",
+  },
 ];
 
 export const education = [
